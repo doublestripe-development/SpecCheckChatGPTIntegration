@@ -1,0 +1,7 @@
+﻿services:
+  speccheckchatgpt:
+    image: speccheckchatgpt
+    build:
+      context: .
+      dockerfile: SpecCheckChatGPT/Dockerfile
+
