@@ -1,4 +1,5 @@
 using SpecCheckChatGPT.Components;
+using SpecCheckChatGPT.Services;
 
 namespace SpecCheckChatGPT;
 
@@ -11,6 +12,7 @@ public class Program
         // Add services to the container.
         builder.Services.AddRazorComponents()
             .AddInteractiveServerComponents();
+        builder.Services.AddHttpClient<OpenAiComparisonService>();
 
         var app = builder.Build();
 
